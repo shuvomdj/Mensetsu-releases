@@ -1,6 +1,6 @@
 {
-  "versionCode": 435,
-  "versionName": "4.35",
-  "apk": "https://raw.githubusercontent.com/shuvomdj/mensetsu-releases/main/apk/Mensetsu-V4.35.apk",
-  "notes": "Test of in-app update."
+  "versionCode": 436,
+  "versionName": "4.36",
+  "apk": "https://raw.githubusercontent.com/shuvomdj/mensetsu-releases/main/apk/Mensetsu-V4.36.apk",
+  "notes": "Fryer simulator: message line removed."
 }
